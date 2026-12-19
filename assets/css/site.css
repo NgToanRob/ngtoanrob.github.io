@@ -109,3 +109,19 @@ h4 { color: var(--white); margin: 0 0 6px; font-size: 16px; font-weight: 600; }
   .skills div { grid-template-columns: 1fr; gap: 2px; }
   .list li { grid-template-columns: 1fr; gap: 0; }
 }
+
+/* experience: one block, rows with title left and text right */
+.xp { background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+.xp .job { background: none; border: 0; border-radius: 0; margin: 0; padding: 22px 24px; border-bottom: 1px solid var(--line);
+  background: linear-gradient(90deg, rgba(125, 211, 252, .06), rgba(167, 139, 250, .04) 60%, transparent); }
+.roles { padding: 0 24px; }
+.role { display: grid; grid-template-columns: 230px 1fr; gap: 28px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.role:last-child { border-bottom: 0; }
+.role-head h4 { font-size: 15.5px; line-height: 1.35; margin: 0; }
+.role-head .card-tag { margin-bottom: 6px; }
+.role p { margin: 0; font-size: 14.5px; line-height: 1.7; color: #a3aab6; }
+@media (max-width: 720px) {
+  .xp .job { padding: 18px; }
+  .roles { padding: 0 18px; }
+  .role { grid-template-columns: 1fr; gap: 8px; padding: 18px 0; }
+}
