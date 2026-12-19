@@ -84,7 +84,6 @@
       <div class="roles">
         <article class="role">
           <div class="role-head"><div class="card-tag">manipulation</div><h4>Learning-based Manipulation (VA/VLA)</h4>
-            <div class="media placeholder" style="--g:linear-gradient(135deg,#1f3a4d,#3b6d8f)"><span class="play">▶</span><span class="cap">π0.5 + ACT · parcel sorting</span></div>
           </div>
           <p>Led the VA/VLA research team to research, train and deploy manipulation policies on the OpenArm
             platform. Implemented ACT (Action Chunking with Transformers) for object sorting, restructured π0.5 into
@@ -93,7 +92,9 @@
             mentored two batches of the Vingroup Applied AI Talent Program on VA/VLA.</p>
         </article>
         <article class="role">
-          <div class="role-head"><div class="card-tag">software</div><h4>Robotics Platform</h4></div>
+          <div class="role-head"><div class="card-tag">software</div><h4>Robotics Platform</h4>
+            <button class="media yt" data-yt="rSVRZtWi1Yc" aria-label="Play video: Humanoid Platform: Global Debut"><img src="https://i.ytimg.com/vi/rSVRZtWi1Yc/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()" /><span class="play">▶</span></button>
+            <div class="media-note">Video minh họa · VinRobotics — Humanoid Platform: Global Debut</div></div>
           <p>Built an end-to-end software platform for robots with locomotion and manipulation, from real-time
             control to high-level operation: runtime framework, locomotion, arm and hand control runtimes, session
             logging, and a Studio for control and monitoring. The communication layer runs at high frequency with
@@ -102,7 +103,6 @@
         </article>
         <article class="role">
           <div class="role-head"><div class="card-tag">imitation learning</div><h4>Whole-Body Tracking &amp; Motion Retargeting</h4>
-            <div class="media placeholder" style="--g:linear-gradient(135deg,#4a2236,#8f4a63)"><span class="play">▶</span><span class="cap">flips · Vovinam · MMA</span></div>
           </div>
           <p>Implemented retargeting of human motion from MoCap and open-source datasets to humanoid embodiments.
             Developed imitation learning pipelines for getting up, lying down, dancing, somersaults/flips, Vovinam,
@@ -111,14 +111,14 @@
         </article>
         <article class="role">
           <div class="role-head"><div class="card-tag">locomotion</div><h4>Imitation Learning for Locomotion</h4>
-            <div class="media placeholder" style="--g:linear-gradient(135deg,#23402f,#4a8a63)"><span class="play">▶</span><span class="cap">human-style walking</span></div>
           </div>
           <p>Researched, implemented, trained and deployed style-learning algorithms for humanoid locomotion,
             enabling natural, human-like walking while maintaining stability and controllability.</p>
         </article>
         <article class="role">
           <div class="role-head"><div class="card-tag">reinforcement learning</div><h4>MPC-Based Reinforcement Learning</h4>
-            <div class="media placeholder" style="--g:linear-gradient(135deg,#3b2d55,#6d55a0)"><span class="play">▶</span><span class="cap">running · stand up · sit down</span></div>
+            <button class="media yt" data-yt="AIRifsVKtyc" aria-label="Play video: Humanoid Robots Reaching Human-Level Walking Speed"><img src="https://i.ytimg.com/vi/AIRifsVKtyc/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()" /><span class="play">▶</span></button>
+            <div class="media-note">Video minh họa · VinRobotics — Humanoid Robots Reaching Human-Level Walking Speed</div>
           </div>
           <p>Built RL algorithms on top of whole-body MPC for humanoid locomotion (including running) and extreme
             motions such as standing up and sitting down. Thanks to the stability and load-bearing capability of the
@@ -127,7 +127,6 @@
         </article>
         <article class="role">
           <div class="role-head"><div class="card-tag">model-based control</div><h4>Whole-Body Humanoid MPC</h4>
-            <div class="media placeholder" style="--g:linear-gradient(135deg,#4a3a1f,#8f733b)"><span class="play">▶</span><span class="cap">yoga-like poses under payload</span></div>
           </div>
           <p>Co-designed a high-performance humanoid control system covering locomotion and dynamically precise
             whole-body motions (standing up, sitting down, yoga-like poses). Primary owner of optimizing the control
@@ -206,6 +205,22 @@
     <span>© 2026 Toan Nguyen</span>
     <a href="#top">back to top ↑</a>
   </footer>
+  <script>
+    // Load the YouTube player only when the visitor clicks a thumbnail.
+    document.querySelectorAll('.media.yt').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var box = document.createElement('div');
+        box.className = 'media';
+        var f = document.createElement('iframe');
+        f.src = 'https://www.youtube-nocookie.com/embed/' + btn.dataset.yt + '?autoplay=1&rel=0';
+        f.title = btn.getAttribute('aria-label');
+        f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        f.allowFullscreen = true;
+        box.appendChild(f);
+        btn.replaceWith(box);
+      }, { once: true });
+    });
+  </script>
 </body>
 
 </html>

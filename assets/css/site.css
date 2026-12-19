@@ -134,3 +134,8 @@ h4 { color: var(--white); margin: 0 0 6px; font-size: 16px; font-weight: 600; }
 .media .play { width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,.18); display: grid; place-items: center; color: #fff; font-size: 13px; backdrop-filter: blur(4px); }
 .media .cap { font-family: var(--mono); font-size: 11px; color: rgba(255,255,255,.85); text-align: center; padding: 0 8px; }
 @media (max-width: 720px) { .role { grid-template-columns: 1fr; } .media { max-width: 420px; } }
+.media.yt { display: grid; place-items: center; padding: 0; cursor: pointer; background: linear-gradient(135deg, #1b2230, #2a3347); }
+.media.yt img { position: absolute; inset: 0; opacity: .85; transition: opacity .2s; }
+.media.yt:hover img { opacity: 1; }
+.media.yt .play { position: relative; width: 44px; height: 44px; background: rgba(0,0,0,.55); }
+.media-note { margin-top: 6px; font-family: var(--mono); font-size: 11px; color: var(--muted); line-height: 1.4; }
